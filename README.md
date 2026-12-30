@@ -1,11 +1,11 @@
-# Virtual Vogue 👗✨
+#  ROOPVERSE-3D-Fashion👗✨
 
 > **Step in. Explore. Shop.**  
 > An immersive 3D clothing-store website concept where customers can explore a virtual boutique, browse outfits, and view selected clothing on a fashion model.
 
 ## 🌸 Project idea
 
-Virtual Vogue is designed to make online clothing shopping feel more like visiting a real store. Instead of only scrolling through flat product cards, customers enter a virtual showroom and explore clothing in an interactive way.
+ROOPVERSE is designed to make online clothing shopping feel more like visiting a real store. Instead of only scrolling through flat product cards, customers enter a virtual showroom and explore clothing in an interactive way.
 
 ## ⭐ Planned features
 
@@ -34,10 +34,10 @@ Virtual Vogue is designed to make online clothing shopping feel more like visiti
 The images in `assets/images/` are visual design references generated for this project. They are concept images, not screenshots of a working website.
 
 ### Project showcase
-![Virtual Vogue project showcase](assets/images/virtual-vogue-showcase.png)
+![ROOPVERSE project showcase](assets/images/virtual-vogue-showcase.png)
 
 ### Store and interface concept
-![Virtual Vogue store concept](assets/images/virtual-vogue-store-concept.png)
+![ROOPVERSE store concept](assets/images/virtual-vogue-store-concept.png)
 
 ## 🧰 Suggested technology stack
 
@@ -136,4 +136,4 @@ For the first version, build a small showroom with a few outfits. A full 3D stor
 
 Make online fashion shopping feel more personal, playful, and immersive.
 
-**Virtual Vogue — your fashion store, from anywhere!**
+**ROOPVERSE — your fashion store, from anywhere!**
